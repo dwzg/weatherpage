@@ -1,9 +1,9 @@
 {
-  "scored_at": "2026-11-30",
+  "scored_at": "2026-12-07",
   "from": "2026-09-22",
-  "to": "2026-11-29",
-  "hours": 1614,
-  "base_rate": 0.255,
+  "to": "2026-12-06",
+  "hours": 1782,
+  "base_rate": 0.234,
   "models": [
     "2026-09-21",
     "2026-09-22",
@@ -16,54 +16,55 @@
     "2026-10-26",
     "2026-11-09",
     "2026-11-16",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-30"
   ],
   "horizon_hours": 6,
   "rain_mm": 0.2,
   "labels": "the nearest weather-service rain gauge",
   "model": {
-    "brier": 0.1369,
-    "bss": 0.279,
-    "auc": 0.843,
-    "csi": 0.402,
-    "kss": 0.482,
-    "pod": 0.939,
-    "far": 0.587,
-    "fires": 0.58,
-    "hours": 1613,
-    "base_rate": 0.255
+    "brier": 0.1282,
+    "bss": 0.285,
+    "auc": 0.849,
+    "csi": 0.367,
+    "kss": 0.459,
+    "pod": 0.926,
+    "far": 0.622,
+    "fires": 0.574,
+    "hours": 1781,
+    "base_rate": 0.234
   },
   "reliability": [
     {
       "from": 0.0,
       "to": 0.1,
-      "hours": 598,
-      "predicted": 0.04,
-      "observed": 0.027,
+      "hours": 673,
+      "predicted": 0.042,
+      "observed": 0.025,
       "thin": false
     },
     {
       "from": 0.1,
       "to": 0.2,
-      "hours": 271,
-      "predicted": 0.145,
-      "observed": 0.166,
+      "hours": 341,
+      "predicted": 0.142,
+      "observed": 0.147,
       "thin": false
     },
     {
       "from": 0.2,
       "to": 0.3,
-      "hours": 223,
-      "predicted": 0.248,
-      "observed": 0.291,
+      "hours": 245,
+      "predicted": 0.246,
+      "observed": 0.265,
       "thin": false
     },
     {
       "from": 0.3,
       "to": 0.4,
-      "hours": 138,
+      "hours": 139,
       "predicted": 0.348,
-      "observed": 0.391,
+      "observed": 0.388,
       "thin": false
     },
     {
@@ -116,14 +117,14 @@
     }
   ],
   "rules": {
-    "brier": 0.3643,
-    "bss": -0.919,
-    "auc": 0.736,
-    "csi": 0.397,
+    "brier": 0.3653,
+    "bss": -1.038,
+    "auc": 0.737,
+    "csi": 0.373,
     "kss": 0.473,
-    "pod": 0.942,
-    "far": 0.593,
-    "fires": 0.589,
-    "hours": 1614
+    "pod": 0.928,
+    "far": 0.616,
+    "fires": 0.566,
+    "hours": 1782
   }
 }
