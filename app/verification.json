@@ -1,9 +1,9 @@
 {
-  "scored_at": "2026-12-14",
+  "scored_at": "2026-12-21",
   "from": "2026-09-22",
-  "to": "2026-12-13",
-  "hours": 1950,
-  "base_rate": 0.251,
+  "to": "2026-12-20",
+  "hours": 2118,
+  "base_rate": 0.244,
   "models": [
     "2026-09-21",
     "2026-09-22",
@@ -18,94 +18,95 @@
     "2026-11-16",
     "2026-11-23",
     "2026-11-30",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-14"
   ],
   "horizon_hours": 6,
   "rain_mm": 0.2,
   "labels": "the nearest weather-service rain gauge",
   "model": {
-    "brier": 0.1313,
-    "bss": 0.302,
-    "auc": 0.853,
-    "csi": 0.4,
-    "kss": 0.483,
-    "pod": 0.92,
-    "far": 0.586,
-    "fires": 0.559,
-    "hours": 1949,
-    "base_rate": 0.251
+    "brier": 0.1368,
+    "bss": 0.258,
+    "auc": 0.834,
+    "csi": 0.366,
+    "kss": 0.435,
+    "pod": 0.94,
+    "far": 0.625,
+    "fires": 0.611,
+    "hours": 2117,
+    "base_rate": 0.244
   },
   "reliability": [
     {
       "from": 0.0,
       "to": 0.1,
-      "hours": 727,
+      "hours": 746,
       "predicted": 0.044,
-      "observed": 0.028,
+      "observed": 0.027,
       "thin": false
     },
     {
       "from": 0.1,
       "to": 0.2,
-      "hours": 383,
-      "predicted": 0.142,
-      "observed": 0.159,
+      "hours": 402,
+      "predicted": 0.141,
+      "observed": 0.152,
       "thin": false
     },
     {
       "from": 0.2,
       "to": 0.3,
-      "hours": 258,
+      "hours": 276,
       "predicted": 0.247,
-      "observed": 0.283,
+      "observed": 0.264,
       "thin": false
     },
     {
       "from": 0.3,
       "to": 0.4,
-      "hours": 152,
+      "hours": 168,
       "predicted": 0.348,
-      "observed": 0.421,
+      "observed": 0.393,
       "thin": false
     },
     {
       "from": 0.4,
       "to": 0.5,
-      "hours": 114,
+      "hours": 124,
       "predicted": 0.447,
-      "observed": 0.535,
+      "observed": 0.492,
       "thin": false
     },
     {
       "from": 0.5,
       "to": 0.6,
-      "hours": 114,
+      "hours": 139,
       "predicted": 0.551,
-      "observed": 0.57,
+      "observed": 0.482,
       "thin": false
     },
     {
       "from": 0.6,
       "to": 0.7,
-      "hours": 83,
-      "predicted": 0.655,
-      "observed": 0.639,
+      "hours": 111,
+      "predicted": 0.653,
+      "observed": 0.514,
       "thin": false
     },
     {
       "from": 0.7,
       "to": 0.8,
-      "hours": 79,
+      "hours": 104,
       "predicted": 0.744,
-      "observed": 0.81,
+      "observed": 0.75,
       "thin": false
     },
     {
       "from": 0.8,
       "to": 0.9,
-      "hours": 33,
-      "predicted": 0.837,
-      "observed": 0.788,
+      "hours": 41,
+      "predicted": 0.834,
+      "observed": 0.732,
       "thin": false
     },
     {
@@ -118,14 +119,14 @@
     }
   ],
   "rules": {
-    "brier": 0.3569,
-    "bss": -0.897,
-    "auc": 0.737,
-    "csi": 0.394,
-    "kss": 0.473,
-    "pod": 0.924,
-    "far": 0.593,
-    "fires": 0.57,
-    "hours": 1950
+    "brier": 0.3824,
+    "bss": -1.075,
+    "auc": 0.723,
+    "csi": 0.372,
+    "kss": 0.446,
+    "pod": 0.928,
+    "far": 0.617,
+    "fires": 0.591,
+    "hours": 2118
   }
 }
